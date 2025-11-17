@@ -1,23 +1,29 @@
-async function sayHello(param) {
+const ACTIONS = {
+  RESOLVE: 'resolve',
+  REJECT: 'reject',
+};
+
+function sayHello(action, delay = 1000) {
   return new Promise((resolve, reject) => {
     setTimeout(() => {
-      if (param === 'resolve') {
-        return resolve('Hello, world!');
+      if (action === 'resolve') {
+        resolve('Hello, world!');
       }
-      if (param === 'reject') {
-        return reject(new Error('Some error!'));
+      if (action === 'reject') {
+        reject(new Error('Some error!'));
       }
-    }, 1000);
+      reject(new Error(`Unknown action: ${action}`));
+    }, delay);
   });
 }
 
 async function run() {
   try {
-    const res = await sayHello('resolve');
-    console.log(res);
-    await sayHello('reject');
+    const greeting = await sayHello(ACTIONS.RESOLVE);
+    console.log(greeting);
+    await sayHello(ACTIONS.REJECT);
   } catch (error) {
-    console.log(error.message);
+    console.log('Caught error: ', error.message);
   }
 }
-run();
+run().catch(console.error);
