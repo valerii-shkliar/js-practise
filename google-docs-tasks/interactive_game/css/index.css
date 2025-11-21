@@ -1,0 +1,184 @@
+p,
+div,
+header,
+footer,
+main,
+section,
+article,
+a,
+span,
+strong,
+nav,
+ul,
+li,
+ol,
+img {
+  padding: 0px;
+  margin: 0px;
+  border: none;
+  line-height: normal;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* Links */
+a,
+a:link,
+a:visited {
+  text-decoration: none;
+}
+
+/* Common */
+aside,
+nav,
+footer,
+header,
+section,
+main {
+  display: block;
+}
+
+ul,
+ul li {
+  list-style: none;
+}
+
+img {
+  vertical-align: top;
+}
+
+img,
+svg {
+  height: auto;
+}
+
+address {
+  font-style: normal;
+}
+
+/* Form */
+a {
+  display: inline-block;
+  cursor: pointer;
+}
+
+button::-moz-focus-inner {
+  padding: 0;
+  border: 0;
+}
+
+label {
+  cursor: pointer;
+}
+
+legend {
+  display: block;
+}
+
+.game .new-game-box {
+  display: flex;
+  gap: 10px;
+}
+.game .new-game-box .craft-box form {
+  background-color: bisque;
+  border-radius: 7px;
+  padding: 10px;
+  max-width: 300px;
+}
+.game .new-game-box .craft-box form .input-box {
+  margin-bottom: 20px;
+}
+.game .new-game-box .craft-box form .createPlayerBtn {
+  padding: 12px 25px;
+  border-radius: 10px;
+  background-color: rgb(51, 0, 255);
+  color: aliceblue;
+}
+.game .new-game-box .craft-box form .createPlayerBtn.disable {
+  background-color: #ccc;
+  color: black;
+}
+.game .new-game-box .reset-game-box {
+  background-color: bisque;
+  border-radius: 7px;
+  padding: 10px;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+.game .new-game-box .reset-game-box .resetGameBtn {
+  padding: 12px 25px;
+  border-radius: 10px;
+  background-color: rgb(51, 0, 255);
+  color: aliceblue;
+  text-wrap: nowrap;
+}
+.game .new-game-box .reset-game-box .resetGameBtn.disable {
+  background-color: #ccc;
+  color: black;
+}
+.game .action-box .startGameBtn {
+  padding: 12px 25px;
+  border-radius: 10px;
+  background-color: rgb(255, 25, 0);
+  color: aliceblue;
+}
+.game .action-box .startGameBtn.disable {
+  background-color: #ccc;
+  color: black;
+}
+.game .game-status-box .game-step,
+.game .game-status-box .game-action {
+  width: 400px;
+  margin: 0 auto;
+  background-color: yellow;
+  color: rgb(68, 0, 255);
+  border-radius: 10px;
+  padding: 5px 10px;
+  text-align: center;
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+.game .players-box {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+.game .players-box .card {
+  padding: 20px;
+  border-radius: 10px;
+  max-width: 200px;
+}
+.game .players-box .card .property {
+  margin-bottom: 10px;
+}
+.game .players-box .card.player {
+  background-color: rgb(205, 246, 255);
+}
+.game .players-box .card.monster {
+  background-color: rgb(255, 205, 205);
+  color: rgb(14, 20, 76);
+}
+.game .manage-game-box {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+.game .manage-game-box button.action {
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+.game .manage-game-box button.action.fight {
+  background-color: rgb(94, 255, 0);
+  color: aliceblue;
+}
+.game .manage-game-box button.action.disable {
+  background-color: #ccc;
+  color: black;
+}/*# sourceMappingURL=index.css.map */
