@@ -1,0 +1,8 @@
+.light-theme {
+  background-color: azure;
+  color: rgb(22, 0, 44);
+}
+.dark-theme {
+  background-color: rgb(13, 19, 71);
+  color: rgb(196, 196, 196);
+}
