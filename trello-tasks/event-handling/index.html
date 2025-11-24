@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Event Handling</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script defer src="./index.js"></script>
+  </head>
+  <body>
+    <form action="POST" class="registration-form" novalidate>
+      <h3 class="register-title">Registration</h3>
+      <div class="form-item">
+        <label for="name">Your name:</label>
+        <input
+          type="text"
+          id="name"
+          name="name"
+          class="user-input"
+          required
+          autocomplete="on"
+          value="Tom"
+        />
+        <span class="error-message"></span>
+        <div class="tool-tip">Input your name</div>
+      </div>
+      <div class="form-item">
+        <label for="email">Your email:</label>
+        <input
+          type="email"
+          id="email"
+          name="email"
+          class="user-input"
+          required
+          autocomplete="on"
+          value="test@gmail.com"
+        />
+        <span class="error-message"></span>
+        <div class="tool-tip">Input your email</div>
+      </div>
+      <div class="form-item">
+        <label for="password">Create password:</label>
+        <input
+          type="password"
+          id="password"
+          name="password"
+          class="user-input"
+          required
+          autocomplete="on"
+          value="Qwerty12345$$"
+        />
+        <span class="error-message"></span>
+        <div class="tool-tip">
+          Password must be 8 or longer <br />Password must include: <br />
+          - 1 or more lower letter <br />- 1 or more upper letter <br />- 1 or more upper digit
+          <br />- 1 or more upper symbol
+        </div>
+      </div>
+      <button class="send-form-btn">Register</button>
+    </form>
+  </body>
+</html>
