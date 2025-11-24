@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM manipulation</title>
+    <link rel="stylesheet" href="./index.css" />
+    <script defer src="./index.js"></script>
+  </head>
+  <body>
+    <div class="gallery-pictures">
+      <div class="light-box">
+        <div class="arrow-box">
+          <button class="arrow-left">Left</button>
+          <button class="arrow-right">Right</button>
+        </div>
+      </div>
+      <form action="POST" class="adding-picture">
+        <label for="load-picture">Enter picture URL:</label>
+        <input type="text" name="load" id="load-picture" value="https://placehold.co/300x200" />
+        <label for="description-picture">Enter picture description:</label>
+        <input type="text" name="description" id="description-picture" value="Image" />
+        <button type="submit" class="addPictureBtn">Add picture</button>
+      </form>
+      <div class="pictures-box"></div>
+    </div>
+  </body>
+</html>
